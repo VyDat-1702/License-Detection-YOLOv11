@@ -1,0 +1,29 @@
+<annotation>
+	<folder></folder>
+	<filename>20220713_124116_jpg.rf.f01c7a4ebdfabf3ddb8dc4a76aa94c66.jpg</filename>
+	<path>20220713_124116_jpg.rf.f01c7a4ebdfabf3ddb8dc4a76aa94c66.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>Carplate</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>259</xmin>
+			<xmax>377</xmax>
+			<ymin>296</ymin>
+			<ymax>367</ymax>
+		</bndbox>
+	</object>
+	<metadata>
+	</metadata>
+</annotation>
